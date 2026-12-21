@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de tarefas</title>
+  </head>
+  <body>
+    <main>
+      <h1>Minhas tarefas</h1>
+
+      <form id="form-tarefa">
+        <label for="texto">Tarefa</label>
+        <input id="texto" type="text" required>
+
+        <label for="prioridade">Prioridade</label>
+        <select id="prioridade">
+          <option value="baixa">Baixa</option>
+          <option value="media">Média</option>
+          <option value="alta">Alta</option>
+        </select>
+
+        <label for="data">Data</label>
+        <input id="data" type="date">
+
+        <button type="submit">Adicionar</button>
+      </form>
+
+      <nav aria-label="Filtros">
+        <button type="button" data-filtro="todas">Todas</button>
+        <button type="button" data-filtro="ativas">Ativas</button>
+        <button type="button" data-filtro="concluidas">Concluídas</button>
+      </nav>
+
+      <p id="contador"></p>
+      <ul id="lista"></ul>
+    </main>
+
+    <script src="tarefas.js">
+     <script src="tarefas.js"></script>
+     <script src="app.js"></script> 
+ </script>
+  </body>
+</html>
